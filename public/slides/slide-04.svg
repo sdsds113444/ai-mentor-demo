@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='720'>
+    <rect width='1280' height='720' fill='#FDF6EC'/>
+    <rect x='40' y='40' width='1200' height='640' fill='none' stroke='#EF3124' stroke-width='3' rx='16'/>
+    <text x='640' y='320' font-family='Arial' font-size='28' fill='#9a9a9a' text-anchor='middle'>Демо-слайд 4 / 6</text>
+    <text x='640' y='380' font-family='Arial' font-size='48' fill='#201A24' text-anchor='middle' font-weight='bold'>Основные параметры</text>
+  </svg>
